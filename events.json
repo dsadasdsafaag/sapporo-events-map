@@ -1,0 +1,26 @@
+[
+  {
+    "id": "evt-0001",
+    "title": "さっぽろオータムフェスト（例）",
+    "dateStart": "2025-09-01T10:00:00+09:00",
+    "dateEnd": "2025-09-30T20:00:00+09:00",
+    "venue": "大通公園",
+    "address": "北海道札幌市中央区大通西",
+    "lat": 43.060287,
+    "lng": 141.3545,
+    "category": "グルメ",
+    "url": "https://example.com/autumnfest"
+  },
+  {
+    "id": "evt-0002",
+    "title": "札幌芸術の森 クラフトイベント（例）",
+    "dateStart": "2025-07-20T09:30:00+09:00",
+    "dateEnd": "2025-07-21T17:00:00+09:00",
+    "venue": "札幌芸術の森",
+    "address": "北海道札幌市南区芸術の森",
+    "lat": 42.9577,
+    "lng": 141.3512,
+    "category": "アート",
+    "url": "https://example.com/craftevent"
+  }
+]
